@@ -2,7 +2,7 @@
 
 **AI product leader. I take products from zero to one and scale them, with a focus on generative AI and the unit economics behind it.**
 
-8 years in product, 9 in technology. I started as a front-end developer, moved into product as a first hire, and have since built and launched five products end to end across enterprise SaaS, consumer subscription and two-sided marketplaces. Today I lead AI product at **Zee Entertainment**, where I built **Trinetra**, an AI filmmaking platform, from scratch.
+8 years in product, 9 in technology. I started as a front-end developer, moved into product as a first hire, and have since built and launched five products end to end across enterprise SaaS, consumer subscription and two-sided marketplaces. Most recently I led AI product at **Zee Entertainment**, where I built **Trinetra**, an AI filmmaking platform, from scratch.
 
 I'm technical enough to read code, design system architecture and argue productively with ML engineers, and my lens is always product and business first: margin, conversion, retention, trust.
 
@@ -34,7 +34,7 @@ Media & entertainment · short-form video and OTT · creator economy · photogra
 | **5 products** | Built and launched end to end |
 | **15 direct reports** | Across engineering, ML, design and content production |
 | **33K+ customers** | Professional photographers in 50+ countries at Aftershoot |
-| **4 to 8x** | Lower production cost for AI-made micro-drama vs traditional production |
+| **8 to 16x** | Lower cost per finished minute than traditional production |
 | **+39%** | Trial-to-paid conversion from rebuilt workflows |
 | **NPS 55 → 90** | WhatTheFont and Search at Monotype |
 
@@ -42,30 +42,36 @@ Media & entertainment · short-form video and OTT · creator economy · photogra
 
 ### Experience
 
-**Zee Entertainment** · Director, AI Product Lead · Mar 2026 to now
-*Trinetra: AI filmmaking and content intelligence platform for BULLET, Zee's micro-drama venture*
+**Zee Entertainment** · Director, AI Product Lead · Mar 2026 to Oct 2026
+*Trinetra: AI filmmaking and video production platform*
 - Built Trinetra from zero (no product, team or customers), owning P&L, pricing, model portfolio, commercial terms and go-to-market, leading 15 direct reports.
-- Designed **Vidya**, a conversational agent: creators describe a scene in plain language, the system writes studio-grade prompts and generates video with dialogue, music and lip-sync. Replaced a five-tool workflow with one surface, plus a browser-based dubbing pipeline.
+- Shipped **Vidya**, a production AI agent (Claude, 20 tools) that turns plain-language scene descriptions into finished video with dialogue, music and lip-sync. Replaced a five-tool workflow with one surface, plus a browser-based dubbing pipeline.
+- Shipped an audio-to-video product for a national radio partner, where a conductor agent directs 7 specialist agents. Both products run on spend guardrails: cost previews, credit caps, loop limits and human approval before credits are spent.
 - Scaled AI production to 6 to 7 finished minutes a day and 3 complete micro-dramas a month, script to dubbed, lip-synced video.
-- Found that raw model acceptance ran 20 to 40%, so **retakes, not generation price, drive cost**. Shipped RAG-based prompt rewriting and storyboard-first approval to get shots right on the first attempt.
-- Architected multi-provider routing across 15+ models with priority-based failover and config-driven rollout. It absorbed two provider outages with zero user impact. Built the evaluation framework (quality, latency, cost, policy reliability, language support) behind provider selection.
-- Designed multi-tier usage-based pricing across creator, agency, enterprise and reseller segments, separating customer price from volatile vendor cost.
-- Signed Zee's content division as anchor account, negotiating IP, confidentiality and content governance with legal, and won a pilot with Big FM (60+ national stations).
-- Defined content safety: automated moderation, real-person likeness detection and copyright-safe music policy. Shipped two adjacent products: in-house music generation and AI script analysis (ROI, casting and budget forecasts).
+- Found that raw model acceptance ran 20 to 40%, so **retakes, not generation price, drive cost**. Shipped RAG-based prompt rewriting and storyboard-first approval, bringing cost per finished minute to 8 to 16x below traditional production.
+- Built multi-provider routing across 15 providers with automatic failover, matching each shot to a model by capability first, then cost. It absorbed two provider outages with zero user impact. Built the evaluation framework (quality, latency, cost, policy reliability, language support) behind provider selection.
+- Designed credit-based pricing across 4 subscription tiers plus enterprise, agency and reseller channels, with real-time margin per model.
+- Signed contracts with a national radio partner and independent production houses within 60 days, and unblocked the anchor contract by designing a likeness consent and licensing workflow with Zee legal.
+- Defined content safety: automated moderation, real-person likeness detection and copyright-safe music policy. Also shipped in-house music generation.
+
+*Trishul: script greenlighting for Bullet, Zee's micro-drama app*
+- Owned AI product strategy for **Trishul**, which Bullet uses to decide which scripts to greenlight across 7 Indian languages.
+- Built a closed-loop eval system that scores every release before launch, then checks it against real audience and revenue data. All 5 model versions were judged on measured outcomes.
+- Shipped a script agent with 8 tools, and gated its releases on a 500-question test bank across 14 user roles plus regression tests from real user issues.
 
 **Aftershoot** · Product Manager · Jul 2023 to Mar 2026
 *AI photography platform, Series A, 33K+ paying customers in 50+ countries*
 - Led 5 PMs and APMs, owning strategy, roadmap and P&L for Culling, Editing and Retouching.
 - Lifted trial-to-paid conversion **39%** by rebuilding Culling and Editing workflows after 100+ user interviews.
 - Launched Creator Marketplace 0-to-1 in 8 weeks (10 creators, 30+ edit styles). NPS went from 63 to 89 and Editing-funnel conversion rose **43%**.
-- Cut churn **27%** with cohort-targeted win-back programs by plan, geography and usage.
-- Worked with ML to optimize on-device culling inference: **32%** better model performance and **$150K a year** less compute.
+- Cut monthly churn from **5% to 3.6%** in 3 months with cohort-targeted win-back programs by plan, geography and usage.
+- Worked with ML to improve culling model accuracy, cutting manual overrides of AI picks **32%** and compute cost by **$150K a year**.
 - Shipped OTA updates (latest-version adoption 37% → 72%) and took Tethering from concept to beta in 8 weeks with 3K+ early adopters.
 
 **Monotype** · Technical Product Manager · Mar 2022 to Jun 2023
 *Global font technology, enterprise SaaS*
 - Owned Search and **WhatTheFont**, the ML-powered font identification tool serving millions of queries across web, desktop and enterprise.
-- Led AI relevance and image-based identification: **25 to 30%** better accuracy, **40%** faster discovery.
+- Led AI relevance and image-based identification: **28%** better accuracy, **40%** faster discovery.
 - Drove a **24%** lift in discovery-to-licensing conversion, raised NPS from 55 to 90, and built Search as a Service on Algolia, adopted across several products.
 
 **Talentopedia** · Product Manager · Jan 2019 to Mar 2022
@@ -96,7 +102,7 @@ A config-driven router that picks the right AI video model for every request, fa
 ### How I work
 
 - **Unit economics first.** Every model choice is also a margin choice. I track cost per generation, retake rate and failover cost the way other teams track uptime.
-- **Talk to users, then cut.** Most of my biggest wins (+39% conversion, 27% less churn) came from interviews and removing things, not adding them.
+- **Talk to users, then cut.** Most of my biggest wins (+39% conversion, monthly churn down from 5% to 3.6%) came from interviews and removing things, not adding them.
 - **Build vs buy, honestly.** Self-hosting open-source models made a real free tier possible. Hiring for deployment skill beat hiring a research team.
 - **Governance unblocks growth.** A clear likeness and rights flow is what got legal to yes on our anchor account.
 
@@ -104,4 +110,4 @@ A config-driven router that picks the right AI video model for every request, fa
 
 ### Find me
 
-[premdutta.com](https://premdutta.com) · [LinkedIn](https://www.linkedin.com/in/duttaprem)
+[Portfolio](https://prem-portfolio-bwbh.vercel.app) · [LinkedIn](https://www.linkedin.com/in/duttaprem)
